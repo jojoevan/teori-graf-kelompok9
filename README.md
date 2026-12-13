@@ -2,6 +2,14 @@
 
 Kumpulan tugas praktikum mata kuliah Teori Graf.
 
+## Anggota Kelompok
+
+| No | Nama | NRP |
+|---|---|---|
+| 1 | Jovan Steve Antony | 5025251038 |
+| 2 | Jonathan Evan Roestamadji | 5025251026 |
+| 3 | Benedictus Imanuel Wicaksono | 5025251039 |
+
 ## Daftar Praktikum
 
 | Folder | Topik | Keterangan |
