@@ -1,6 +1,6 @@
 # Tugas Praktikum 1: Largest Monotonically Increasing Subsequence
 
-Teori Graph (EF234304), Pertemuan III: Tree. Program ini mencari subsequence naik
+Teori Graph, Pertemuan III: Tree. Program ini mencari subsequence naik
 terpanjang dari sebuah urutan bilangan dengan **pendekatan tree** (slide hal. 3),
 lalu memverifikasi hasilnya dengan algoritma DP.
 
@@ -54,7 +54,6 @@ python3 -m unittest discover -s tests -v
 | `formatting.py` | Laporan, gambar tree, penjelasan langkah, dan JSON |
 | `main.py` | Antarmuka: argumen CLI dan menu interaktif |
 | `tests/test_lis.py` | Pengujian, termasuk perbandingan dengan brute force |
-| `GLOSSARY.md` | Daftar istilah |
 
 ## Kompleksitas
 

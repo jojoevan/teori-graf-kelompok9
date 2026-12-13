@@ -1,4 +1,4 @@
-# Teori Graf (EF234304), Kelompok 9
+# Teori Graf, Kelompok 9
 
 Kumpulan tugas praktikum mata kuliah Teori Graf.
 

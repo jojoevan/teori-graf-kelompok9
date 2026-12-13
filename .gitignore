@@ -29,6 +29,9 @@ htmlcov/
 # Output laporan yang dihasilkan program (default menu "Simpan laporan")
 hasil_lis.txt
 
+# Catatan istilah (hanya disimpan lokal)
+GLOSSARY.md
+
 # Editor & IDE
 .vscode/
 .idea/
