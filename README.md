@@ -15,6 +15,7 @@ Kumpulan tugas praktikum mata kuliah Teori Graf.
 | Folder | Topik | Keterangan |
 |---|---|---|
 | [`praktikum-1`](praktikum-1/) | Tree | Largest Monotonically Increasing Subsequence dengan pendekatan tree |
+| [`praktikum-2`](praktikum-2/) | Graph Traversals | The Knight's Tour pada papan 8x8 dengan Hamilton path (open tour) dan Hamilton cycle (closed tour) |
 
 ## Kebutuhan
 
