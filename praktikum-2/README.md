@@ -4,7 +4,7 @@ Repositori ini memuat dua skrip Python untuk menyelesaikan permasalahan The Knig
 
 ## Landasan Teori dan Algoritma
 
-Materi Pertemuan III EF234304 tentang Graph Traversals memodelkan lintasan pada graf melalui konsep Hamilton path dan Hamilton cycle, dengan closed Hamilton path disebut Hamilton cycle. Papan 8x8 dipandang sebagai graf berisi 64 vertex, sedangkan delapan arah lompatan huruf L kuda pada `move_x` dan `move_y` membentuk edge antar vertex.
+Materi TG03 tentang Graph Traversals memodelkan lintasan pada graf melalui konsep Hamilton path dan Hamilton cycle, dengan closed Hamilton path disebut Hamilton cycle. Papan 8x8 dipandang sebagai graf berisi 64 vertex, sedangkan delapan arah lompatan huruf L kuda pada `move_x` dan `move_y` membentuk edge antar vertex.
 
 Mode open tour mencari Hamilton path yang mengunjungi seluruh 64 vertex tepat satu kali dan boleh berakhir di vertex mana pun. Mode closed tour mencari Hamilton cycle, yaitu closed Hamilton path yang berakhir pada kotak yang dapat menyerang kembali vertex awal.
 
